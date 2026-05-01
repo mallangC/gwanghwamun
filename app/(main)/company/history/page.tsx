@@ -8,7 +8,7 @@ const history = [
   {
     period: "2017",
     image: "/history/2017.jpg",
-    items: ["태평양투자그룹 출범", "국내주식 중심 투자 서비스 시작"],
+    items: ["광화문투자그룹 출범", "국내주식 중심 투자 서비스 시작"],
   },
   {
     period: "2018 – 2019",
@@ -76,7 +76,7 @@ export default function HistoryPage() {
             <div className="absolute inset-0 bg-black/30" />
             <div className="absolute bottom-5 left-5 md:bottom-10 md:left-10">
               <p className="text-white/50 text-xs md:text-sm tracking-widest uppercase mb-1">
-                Pacific Investment Group
+                Gwanghwamun Investment Group
               </p>
               <p className="text-white text-3xl md:text-5xl font-bold tracking-tight transition-all duration-500">
                 {history[activeIdx].period}

@@ -4,9 +4,9 @@ import { createClient } from "@/lib/supabase/server";
 import PageHeader from "@/components/PageHeader";
 
 export const metadata: Metadata = {
-  title: "공지사항 | 태평양투자그룹",
-  description: "태평양투자그룹의 공지사항입니다.",
-  openGraph: { title: "공지사항 | 태평양투자그룹", description: "태평양투자그룹의 공지사항입니다." },
+  title: "공지사항 | 광화문투자그룹",
+  description: "광화문투자그룹의 공지사항입니다.",
+  openGraph: { title: "공지사항 | 광화문투자그룹", description: "광화문투자그룹의 공지사항입니다." },
 };
 
 const PAGE_SIZE = 10;
@@ -24,7 +24,7 @@ export default async function NoticesPage({ searchParams }: Props) {
   const supabase = await createClient();
   const { data: notices, count } = await supabase
     .from("notices")
-    .select("id, title, created_at, view_count", { count: "exact" })
+    .select("id, title, created_at", { count: "exact" })
     .order("created_at", { ascending: false })
     .range(from, to);
 

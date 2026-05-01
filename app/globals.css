@@ -6,8 +6,8 @@
 :root {
   --background: #ffffff;
   --foreground: #171717;
-  --primary: #1e3a5f;        /* 기본 남색 */
-  --primary-dark: #152e4d;   /* 호버 시 */
+  --primary: #0f2744;        /* 기본 남색 */
+  --primary-dark: #091c33;   /* 호버 시 */
   --primary-muted: #eef1f6;  /* 연한 배경용 */
 }
 

@@ -3,9 +3,9 @@ import InvestmentHero from "@/components/InvestmentHero";
 import FadeInSection from "@/components/FadeInSection";
 
 export const metadata: Metadata = {
-  title: "지수거래 전략 | 태평양투자그룹",
-  description: "태평양투자그룹의 지수거래 전략. 글로벌 파생상품 시장을 활용한 지수 매매 접근법을 제시합니다.",
-  openGraph: { title: "지수거래 전략 | 태평양투자그룹", description: "태평양투자그룹의 지수거래 전략. 글로벌 파생상품 시장을 활용한 지수 매매 접근법을 제시합니다." },
+  title: "지수거래 전략 | 광화문투자그룹",
+  description: "광화문투자그룹의 지수거래 전략. 글로벌 파생상품 시장을 활용한 지수 매매 접근법을 제시합니다.",
+  openGraph: { title: "지수거래 전략 | 광화문투자그룹", description: "광화문투자그룹의 지수거래 전략. 글로벌 파생상품 시장을 활용한 지수 매매 접근법을 제시합니다." },
 };
 
 const points = [
@@ -92,11 +92,11 @@ export default function IndexTradingPage() {
           <FadeInSection delay={100}>
             <div className="border-l-2 border-gray-200 pl-6 mt-4 space-y-3">
               <p className="text-base md:text-lg text-gray-600 leading-relaxed">
-                태평양투자그룹은 지수거래를 단기적인 매매 수단이 아닌, 반복 가능한 수익 구조로 구축하는 데 집중합니다.
+                광화문투자그룹은 지수거래를 단기적인 매매 수단이 아닌, 반복 가능한 수익 구조로 구축하는 데 집중합니다.
               </p>
               <p className="text-base md:text-lg text-gray-600 leading-relaxed">
                 시장은 언제나 변동성을 만들어내지만, 그 속에서도 일정한 흐름은 존재합니다.
-                태평양투자그룹은 그 흐름 위에서 기준 있는 대응을 이어가며 지속 가능한 결과로 연결되는
+                광화문투자그룹은 그 흐름 위에서 기준 있는 대응을 이어가며 지속 가능한 결과로 연결되는
                 투자 방향을 제시합니다.
               </p>
             </div>

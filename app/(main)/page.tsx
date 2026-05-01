@@ -14,10 +14,10 @@ export default function HomePage() {
         {/* 회사명 */}
         <div className="relative z-20 text-center text-white px-6">
           <p className="text-sm md:text-base font-semibold tracking-[0.3em] uppercase text-gray-300 mb-4">
-            Pacific Investment Group
+            Gwanghwamun Investment Group
           </p>
           <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold tracking-widest mb-6">
-            태평양투자그룹
+            광화문투자그룹
           </h1>
           <div className="w-16 h-px bg-white/40 mx-auto mb-6" />
           <p className="text-sm md:text-base font-semibold text-gray-300 tracking-wide max-w-md mx-auto">
@@ -34,7 +34,7 @@ export default function HomePage() {
           </h2>
           <div className="w-12 h-px bg-primary/40 mx-auto mb-8" />
           <p className="text-gray-500 leading-relaxed max-w-2xl mx-auto text-sm md:text-base">
-            태평양투자그룹은 국내외 금융 시장에서 검증된 투자 전략으로<br className="hidden md:block" />
+            광화문투자그룹은 국내외 금융 시장에서 검증된 투자 전략으로<br className="hidden md:block" />
             고객의 자산을 안전하고 효율적으로 운용합니다.
           </p>
         </div>

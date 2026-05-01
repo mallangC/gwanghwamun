@@ -3,9 +3,9 @@ import InvestmentHero from "@/components/InvestmentHero";
 import FadeInSection from "@/components/FadeInSection";
 
 export const metadata: Metadata = {
-  title: "국내주식 투자 전략 | 태평양투자그룹",
-  description: "태평양투자그룹의 국내주식 투자 전략. 수급과 차트 분석을 기반으로 한 중장기 투자 접근법을 제시합니다.",
-  openGraph: { title: "국내주식 투자 전략 | 태평양투자그룹", description: "태평양투자그룹의 국내주식 투자 전략. 수급과 차트 분석을 기반으로 한 중장기 투자 접근법을 제시합니다." },
+  title: "국내주식 투자 전략 | 광화문투자그룹",
+  description: "광화문투자그룹의 국내주식 투자 전략. 수급과 차트 분석을 기반으로 한 중장기 투자 접근법을 제시합니다.",
+  openGraph: { title: "국내주식 투자 전략 | 광화문투자그룹", description: "광화문투자그룹의 국내주식 투자 전략. 수급과 차트 분석을 기반으로 한 중장기 투자 접근법을 제시합니다." },
 };
 
 const points = [
@@ -114,7 +114,7 @@ export default function DomesticPage() {
                 국내주식 투자는 예측이 아닌 기준으로 접근해야 합니다.
               </p>
               <p className="text-base md:text-lg text-gray-600 leading-relaxed">
-                태평양투자그룹은 일관된 원칙과 체계적인 전략을 통해 변동성이 큰 시장 속에서도
+                광화문투자그룹은 일관된 원칙과 체계적인 전략을 통해 변동성이 큰 시장 속에서도
                 흔들리지 않는 투자 방향을 제시합니다.
               </p>
             </div>

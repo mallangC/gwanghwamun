@@ -16,12 +16,12 @@ function getToday() {
 }
 
 // ── 모달 ────────────────────────────────────────────────────────
-function Modal({ onClose, children }: { onClose: () => void; children: React.ReactNode }) {
+function Modal({ onClose, title, children }: { onClose: () => void; title: string; children: React.ReactNode }) {
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/40 px-4">
       <div className="bg-white w-full max-w-lg max-h-[90vh] overflow-y-auto">
         <div className="flex items-center justify-between px-6 py-4 border-b border-gray-100">
-          <h2 className="text-sm font-medium text-gray-900">새 공지사항 등록</h2>
+          <h2 className="text-sm font-medium text-gray-900">{title}</h2>
           <button onClick={onClose} className="text-gray-400 hover:text-gray-600 text-lg leading-none">×</button>
         </div>
         <div className="px-6 py-5">{children}</div>
@@ -135,6 +135,7 @@ export default function NoticesAdminPage() {
   const [notices, setNotices] = useState<Notice[]>([]);
   const [loading, setLoading] = useState(true);
   const [modalOpen, setModalOpen] = useState(false);
+  const [editTarget, setEditTarget] = useState<Notice | null>(null);
   const [form, setForm] = useState({ title: "", content: "", created_at: getToday() });
   const [submitting, setSubmitting] = useState(false);
 
@@ -148,7 +149,14 @@ export default function NoticesAdminPage() {
   useEffect(() => { loadNotices(); }, []);
 
   function openModal() {
+    setEditTarget(null);
     setForm({ title: "", content: "", created_at: getToday() });
+    setModalOpen(true);
+  }
+
+  function openEditModal(notice: Notice) {
+    setEditTarget(notice);
+    setForm({ title: notice.title, content: notice.content, created_at: notice.created_at });
     setModalOpen(true);
   }
 
@@ -156,8 +164,13 @@ export default function NoticesAdminPage() {
     e.preventDefault();
     setSubmitting(true);
     const supabase = createClient();
-    await supabase.from("notices").insert([form]);
+    if (editTarget) {
+      await supabase.from("notices").update(form).eq("id", editTarget.id);
+    } else {
+      await supabase.from("notices").insert([form]);
+    }
     setModalOpen(false);
+    setEditTarget(null);
     await loadNotices();
     setSubmitting(false);
   }
@@ -198,9 +211,14 @@ export default function NoticesAdminPage() {
                     {new Date(notice.created_at).toLocaleDateString("ko-KR")}
                   </p>
                 </div>
-                <button onClick={() => handleDelete(notice.id)} className="text-xs text-red-400 hover:text-red-600 transition-colors flex-shrink-0">
-                  삭제
-                </button>
+                <div className="flex items-center gap-3 flex-shrink-0">
+                  <button onClick={() => openEditModal(notice)} className="text-xs text-gray-400 hover:text-gray-700 transition-colors">
+                    수정
+                  </button>
+                  <button onClick={() => handleDelete(notice.id)} className="text-xs text-red-400 hover:text-red-600 transition-colors">
+                    삭제
+                  </button>
+                </div>
               </li>
             ))}
           </ul>
@@ -209,7 +227,7 @@ export default function NoticesAdminPage() {
 
       {/* 모달 */}
       {modalOpen && (
-        <Modal onClose={() => setModalOpen(false)}>
+        <Modal onClose={() => { setModalOpen(false); setEditTarget(null); }} title={editTarget ? "공지사항 수정" : "새 공지사항 등록"}>
           <form onSubmit={handleSubmit} className="space-y-4">
             <div>
               <label className="block text-xs text-gray-500 mb-1.5">제목</label>
@@ -242,7 +260,7 @@ export default function NoticesAdminPage() {
                 취소
               </button>
               <button type="submit" disabled={submitting} className="px-5 py-2 text-sm bg-primary text-white hover:bg-primary-dark transition-colors disabled:opacity-50">
-                {submitting ? "등록 중..." : "등록"}
+                {submitting ? (editTarget ? "수정 중..." : "등록 중...") : (editTarget ? "수정" : "등록")}
               </button>
             </div>
           </form>

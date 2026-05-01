@@ -3,9 +3,9 @@ import PageHeader from "@/components/PageHeader";
 import FadeInSection from "@/components/FadeInSection";
 
 export const metadata: Metadata = {
-  title: "대표 인사말 | 태평양투자그룹",
-  description: "태평양투자그룹 대표의 인사말. 투자 철학과 비전을 전합니다.",
-  openGraph: { title: "대표 인사말 | 태평양투자그룹", description: "태평양투자그룹 대표의 인사말. 투자 철학과 비전을 전합니다." },
+  title: "대표 인사말 | 광화문투자그룹",
+  description: "광화문투자그룹 대표의 인사말. 투자 철학과 비전을 전합니다.",
+  openGraph: { title: "대표 인사말 | 광화문투자그룹", description: "광화문투자그룹 대표의 인사말. 투자 철학과 비전을 전합니다." },
 };
 
 export default function GreetingPage() {
@@ -19,7 +19,7 @@ export default function GreetingPage() {
           {/* 인사 */}
           <FadeInSection>
             <p className="text-lg text-gray-700 font-medium mb-6 md:mb-10">
-              안녕하십니까, 태평양투자그룹 대표입니다.
+              안녕하십니까, 광화문투자그룹 대표입니다.
             </p>
           </FadeInSection>
 
@@ -42,7 +42,7 @@ export default function GreetingPage() {
 
             <FadeInSection>
               <div className="border-l-2 border-primary/40 pl-6 py-1 my-8 space-y-4">
-                <p>태평양투자그룹은 이러한 시장의 본질 속에서 출발했습니다.</p>
+                <p>광화문투자그룹은 이러한 시장의 본질 속에서 출발했습니다.</p>
                 <p>
                   우리는 방향을 예측하기보다 현재 시장이 열어두고 있는 가능성을 읽고,
                   그 안에서 확률적으로 유리한 선택을 이어가는 것을 중요하게 생각합니다.
@@ -70,7 +70,7 @@ export default function GreetingPage() {
             </FadeInSection>
             <FadeInSection>
               <p>
-                태평양투자그룹은 앞으로도 투자자분들과 같은 방향을 바라보며,
+                광화문투자그룹은 앞으로도 투자자분들과 같은 방향을 바라보며,
                 더 안정적이고 지속 가능한 투자 환경을 만들어 나가겠습니다.
               </p>
             </FadeInSection>
@@ -80,7 +80,7 @@ export default function GreetingPage() {
           <FadeInSection>
             <div className="mt-10 md:mt-14 pt-8 border-t border-gray-100 text-right space-y-1">
               <p className="text-base text-gray-500">감사합니다.</p>
-              <p className="text-base text-gray-700 font-medium">태평양투자그룹 대표 드림</p>
+              <p className="text-base text-gray-700 font-medium">광화문투자그룹 대표 드림</p>
             </div>
           </FadeInSection>
 

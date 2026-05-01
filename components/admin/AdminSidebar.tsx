@@ -30,7 +30,7 @@ export default function AdminSidebar() {
       <aside className="hidden md:flex w-56 bg-white border-r border-gray-100 flex-col min-h-screen shrink-0">
         <div className="px-6 py-5 border-b border-gray-100">
           <p className="text-xs text-gray-400 mb-1">관리자</p>
-          <p className="text-sm font-medium text-gray-900">태평양투자그룹</p>
+          <p className="text-sm font-medium text-gray-900">광화문투자그룹</p>
         </div>
         <nav className="flex-1 py-4">
           {navItems.map((item) => (

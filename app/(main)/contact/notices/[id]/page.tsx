@@ -13,8 +13,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const supabase = await createClient();
   const { data: notice } = await supabase.from("notices").select("title").eq("id", id).single();
   return {
-    title: notice ? `${notice.title} | 태평양투자그룹` : "공지사항 | 태평양투자그룹",
-    openGraph: { title: notice ? `${notice.title} | 태평양투자그룹` : "공지사항 | 태평양투자그룹" },
+    title: notice ? `${notice.title} | 광화문투자그룹` : "공지사항 | 광화문투자그룹",
+    openGraph: { title: notice ? `${notice.title} | 광화문투자그룹` : "공지사항 | 광화문투자그룹" },
   };
 }
 

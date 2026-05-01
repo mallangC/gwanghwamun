@@ -1,23 +1,23 @@
 import type { Metadata } from "next";
-import localFont from "next/font/local";
+import { Noto_Sans_KR } from "next/font/google";
 import "./globals.css";
 
-const pretendard = localFont({
-  src: "../node_modules/pretendard/dist/web/variable/woff2/PretendardVariable.woff2",
-  variable: "--font-pretendard",
+const notoSansKR = Noto_Sans_KR({
+  subsets: ["latin"],
+  weight: ["300", "400", "500", "700"],
+  variable: "--font-noto-sans-kr",
   display: "swap",
-  weight: "45 920",
 });
 
 export const metadata: Metadata = {
-  title: "태평양투자그룹",
-  description: "태평양투자그룹 공식 홈페이지. 글로벌 흐름 위에서 기준을 제시합니다. 국내주식, 미국주식, 지수거래 전문 투자 그룹.",
+  title: "광화문투자그룹",
+  description: "광화문투자그룹 공식 홈페이지. 글로벌 흐름 위에서 기준을 제시합니다. 국내주식, 미국주식, 지수거래 전문 투자 그룹.",
   metadataBase: new URL("https://thepacificinvest.com"),
   openGraph: {
-    title: "태평양투자그룹",
-    description: "태평양투자그룹 공식 홈페이지. 글로벌 흐름 위에서 기준을 제시합니다. 국내주식, 미국주식, 지수거래 전문 투자 그룹.",
+    title: "광화문투자그룹",
+    description: "광화문투자그룹 공식 홈페이지. 글로벌 흐름 위에서 기준을 제시합니다. 국내주식, 미국주식, 지수거래 전문 투자 그룹.",
     url: "https://thepacificinvest.com",
-    siteName: "태평양투자그룹",
+    siteName: "광화문투자그룹",
     locale: "ko_KR",
     type: "website",
   },
@@ -35,8 +35,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="ko" className={`${pretendard.variable} h-full`}>
-      <body className="min-h-full flex flex-col antialiased font-[--font-pretendard]">{children}</body>
+    <html lang="ko" className={`${notoSansKR.variable} h-full`}>
+      <body className="min-h-full flex flex-col antialiased font-[--font-noto-sans-kr]">{children}</body>
     </html>
   );
 }

@@ -4,11 +4,11 @@ import FadeInSection from "@/components/FadeInSection";
 import PageHeader from "@/components/PageHeader";
 
 export const metadata: Metadata = {
-  title: "회사 개요 | 태평양투자그룹",
-  description: "글로벌 흐름 위에서 기준을 제시합니다. 태평양투자그룹은 국내주식, 미국주식, 지수거래 전문 통합 투자 그룹입니다.",
+  title: "회사 개요 | 광화문투자그룹",
+  description: "글로벌 흐름 위에서 기준을 제시합니다. 광화문투자그룹은 국내주식, 미국주식, 지수거래 전문 통합 투자 그룹입니다.",
   openGraph: {
-    title: "회사 개요 | 태평양투자그룹",
-    description: "글로벌 흐름 위에서 기준을 제시합니다. 태평양투자그룹은 국내주식, 미국주식, 지수거래 전문 통합 투자 그룹입니다.",
+    title: "회사 개요 | 광화문투자그룹",
+    description: "글로벌 흐름 위에서 기준을 제시합니다. 광화문투자그룹은 국내주식, 미국주식, 지수거래 전문 통합 투자 그룹입니다.",
   },
 };
 
@@ -88,7 +88,7 @@ export default function OverviewPage() {
                   핵심 가치로 삼고 있습니다.
                 </p>
                 <p>
-                  태평양투자그룹은 시장을 예측하는 것이 아닌, 시장이 만들어내는 흐름을 해석하고
+                  광화문투자그룹은 시장을 예측하는 것이 아닌, 시장이 만들어내는 흐름을 해석하고
                   그 안에서 유리한 구간을 선별하는 전략적 접근을 지향합니다. 이를 위해 자체적인 분석 시스템과
                   다각도의 지표를 활용하여, 투자 판단에 있어 감정이 아닌 기준이 작동하도록 설계된
                   구조를 구축해왔습니다.
@@ -128,7 +128,7 @@ export default function OverviewPage() {
             <section>
               <h2 className="text-sm text-gray-400 tracking-widest uppercase mb-6">Partner Network</h2>
               <p className="text-base text-gray-600 leading-relaxed">
-                태평양투자그룹은 검증된 파트너 네트워크를 기반으로 운영됩니다. 글로벌 거래소, 증권사,
+                광화문투자그룹은 검증된 파트너 네트워크를 기반으로 운영됩니다. 글로벌 거래소, 증권사,
                 데이터 및 인프라 협력사와의 유기적인 연결을 통해 투자 환경의 안정성과 실행력을 동시에
                 확보하고 있으며, 이를 통해 보다 신뢰할 수 있는 투자 서비스를 제공하고 있습니다.
               </p>
@@ -153,7 +153,7 @@ export default function OverviewPage() {
             <section className="pb-4">
               <div className="space-y-4 text-base text-gray-500 leading-relaxed italic">
                 <p>
-                  태평양투자그룹은 단기적인 성과에 집중하는 조직이 아닌, 장기적으로 살아남는 투자 구조를
+                  광화문투자그룹은 단기적인 성과에 집중하는 조직이 아닌, 장기적으로 살아남는 투자 구조를
                   만드는 것을 목표로 합니다.
                 </p>
                 <p>

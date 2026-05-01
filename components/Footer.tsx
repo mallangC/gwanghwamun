@@ -1,7 +1,7 @@
 import { createClient } from "@/lib/supabase/server";
 
 const defaultConfig = {
-  company_name: "태평양투자그룹",
+  company_name: "광화문투자그룹",
   registration_number: "",
   representative: "",
   address: "",

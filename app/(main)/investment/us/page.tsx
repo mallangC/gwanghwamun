@@ -3,9 +3,9 @@ import InvestmentHero from "@/components/InvestmentHero";
 import FadeInSection from "@/components/FadeInSection";
 
 export const metadata: Metadata = {
-  title: "미국주식 투자 전략 | 태평양투자그룹",
-  description: "태평양투자그룹의 미국주식 투자 전략. 글로벌 트렌드 기반의 미국 시장 포트폴리오 접근법을 제시합니다.",
-  openGraph: { title: "미국주식 투자 전략 | 태평양투자그룹", description: "태평양투자그룹의 미국주식 투자 전략. 글로벌 트렌드 기반의 미국 시장 포트폴리오 접근법을 제시합니다." },
+  title: "미국주식 투자 전략 | 광화문투자그룹",
+  description: "광화문투자그룹의 미국주식 투자 전략. 글로벌 트렌드 기반의 미국 시장 포트폴리오 접근법을 제시합니다.",
+  openGraph: { title: "미국주식 투자 전략 | 광화문투자그룹", description: "광화문투자그룹의 미국주식 투자 전략. 글로벌 트렌드 기반의 미국 시장 포트폴리오 접근법을 제시합니다." },
 };
 
 const points = [
@@ -120,7 +120,7 @@ export default function UsPage() {
                 미국주식 투자는 단순한 종목 선택을 넘어 글로벌 흐름을 이해하는 것이 핵심입니다.
               </p>
               <p className="text-base md:text-lg text-gray-600 leading-relaxed">
-                태평양투자그룹은 데이터 기반 분석과 일관된 기준을 바탕으로 복잡한 글로벌 시장 속에서도
+                광화문투자그룹은 데이터 기반 분석과 일관된 기준을 바탕으로 복잡한 글로벌 시장 속에서도
                 흔들림 없는 투자 방향을 제시합니다.
               </p>
             </div>

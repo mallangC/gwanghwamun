@@ -15,7 +15,7 @@ interface FooterConfig {
 }
 
 const defaultConfig: FooterConfig = {
-  company_name: "태평양투자그룹",
+  company_name: "광화문투자그룹",
   registration_number: "",
   representative: "",
   address: "",
@@ -61,7 +61,7 @@ export default function FooterAdminPage() {
   }
 
   const fields: { key: keyof FooterConfig; label: string; placeholder: string }[] = [
-    { key: "company_name", label: "상호명", placeholder: "태평양투자그룹" },
+    { key: "company_name", label: "상호명", placeholder: "광화문투자그룹" },
     { key: "registration_number", label: "사업자등록번호", placeholder: "000-00-00000" },
     { key: "representative", label: "대표자", placeholder: "홍길동" },
     { key: "address", label: "사업장 주소", placeholder: "서울특별시 강남구 ..." },
@@ -82,7 +82,7 @@ export default function FooterAdminPage() {
               <label className="block text-xs text-gray-500 mb-1.5">{field.label}</label>
               <input
                 type="text"
-                value={config[field.key]}
+                value={config[field.key] ?? ""}
                 onChange={(e) => setConfig({ ...config, [field.key]: e.target.value })}
                 className="w-full border border-gray-200 px-3 py-2 text-sm focus:outline-none focus:border-primary"
                 placeholder={field.placeholder}

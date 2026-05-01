@@ -67,7 +67,7 @@ export default function OverviewHero() {
       <div className="sticky top-25 w-full overflow-hidden h-[35vh] md:h-[50vh]">
 
         {/* 이미지 배경 */}
-        <Image src="/company.jpg" alt="태평양투자그룹" fill className="object-cover" priority />
+        <Image src="/company.jpg" alt="광화문투자그룹" fill className="object-cover" priority />
 
         {/* 흰 오버레이 */}
         <div ref={whiteRef} className="absolute inset-0 bg-white z-10" />

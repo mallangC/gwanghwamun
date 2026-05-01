@@ -3,9 +3,9 @@ import KakaoMap from "@/components/KakaoMap";
 import PageHeader from "@/components/PageHeader";
 
 export const metadata: Metadata = {
-  title: "오시는길 | 태평양투자그룹",
-  description: "태평양투자그룹 오시는길. 서울특별시 영등포구 국제금융로 2길 32 여의도파이낸스 타워.",
-  openGraph: { title: "오시는길 | 태평양투자그룹", description: "태평양투자그룹 오시는길. 서울특별시 영등포구 국제금융로 2길 32 여의도파이낸스 타워." },
+  title: "오시는길 | 광화문투자그룹",
+  description: "광화문투자그룹 오시는길. 서울특별시 영등포구 국제금융로 2길 32 여의도파이낸스 타워.",
+  openGraph: { title: "오시는길 | 광화문투자그룹", description: "광화문투자그룹 오시는길. 서울특별시 영등포구 국제금융로 2길 32 여의도파이낸스 타워." },
 };
 
 const ADDRESS = "서울특별시 영등포구 국제금융로 2길 32 여의도파이낸스 타워";
@@ -19,7 +19,7 @@ export default function DirectionsPage() {
         <div className="max-w-3xl mx-auto">
 
           <div className="rounded overflow-hidden border border-gray-200">
-            <KakaoMap address={ADDRESS} placeName="태평양투자그룹" />
+            <KakaoMap address={ADDRESS} placeName="광화문투자그룹" />
           </div>
 
           <div className="mt-8 space-y-3 text-gray-600">
@@ -30,10 +30,9 @@ export default function DirectionsPage() {
             <div className="flex gap-4">
               <span className="text-gray-400 w-14 shrink-0 text-base">이메일</span>
               <a
-                href="mailto:pacificgroup@google.com"
                 className="text-base md:text-lg hover:text-gray-900 transition-colors"
               >
-                pacificgroup@google.com
+                gwanghwamun-group@google.com
               </a>
             </div>
             {/* <div className="flex gap-4">

@@ -37,7 +37,7 @@ export default function AdminLoginPage() {
       <div className="w-full max-w-sm">
         <div className="text-center mb-10">
           <h1 className="text-xl font-light text-gray-900 tracking-wide">관리자 로그인</h1>
-          <p className="text-xs text-gray-400 mt-2">태평양투자그룹 관리자 페이지</p>
+          <p className="text-xs text-gray-400 mt-2">광화문투자그룹 관리자 페이지</p>
         </div>
 
         <form onSubmit={handleLogin} className="space-y-4">
