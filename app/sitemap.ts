@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 import { createClient } from "@/lib/supabase/server";
 
-const BASE = "https://thepacificinvest.com";
+const BASE = "https://gwanghwainvest.com";
 
 const STATIC_ROUTES: MetadataRoute.Sitemap = [
   { url: `${BASE}`,                          changeFrequency: "monthly",  priority: 1.0  },

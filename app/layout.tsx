@@ -12,11 +12,14 @@ const notoSansKR = Noto_Sans_KR({
 export const metadata: Metadata = {
   title: "광화문투자그룹",
   description: "광화문투자그룹 공식 홈페이지. 글로벌 흐름 위에서 기준을 제시합니다. 국내주식, 미국주식, 지수거래 전문 투자 그룹.",
-  metadataBase: new URL("https://thepacificinvest.com"),
+  metadataBase: new URL("https://gwanghwainvest.com"),
+  alternates: {
+    canonical: "/",
+  },
   openGraph: {
     title: "광화문투자그룹",
     description: "광화문투자그룹 공식 홈페이지. 글로벌 흐름 위에서 기준을 제시합니다. 국내주식, 미국주식, 지수거래 전문 투자 그룹.",
-    url: "https://thepacificinvest.com",
+    url: "https://gwanghwainvest.com",
     siteName: "광화문투자그룹",
     locale: "ko_KR",
     type: "website",
