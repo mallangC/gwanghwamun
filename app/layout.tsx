@@ -22,9 +22,9 @@ export const metadata: Metadata = {
     type: "website",
   },
   verification: {
-    google: "FhDoY-pHgCK4OCPOttRjrgU9w3DEmBfb6cypVjiEGGA",
+    google: "iWaGq-UkJG7TEs48b_BbxlZilpprN9b1VjkwDl6YkLc",
     other: {
-      "naver-site-verification": "2258b28bb8898020122e077e11d8b58f9ffebbf4",
+      "naver-site-verification": "f563e7bcb8742f7c3288c8791abdd6a299454f97",
     },
   },
 };
