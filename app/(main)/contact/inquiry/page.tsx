@@ -27,7 +27,8 @@ export default function InquiryPage() {
 
       if (dbError) throw dbError;
       setSubmitted(true);
-    } catch {
+    } catch (err) {
+      console.error("문의 접수 오류:", err);
       setError("문의 접수 중 오류가 발생했습니다. 잠시 후 다시 시도해 주세요.");
     } finally {
       setLoading(false);
